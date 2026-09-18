@@ -64,6 +64,13 @@ const Projects = () => {
       description: 'A modern skincare experience crafted around beauty, self-care, and effortless elegance.',
       image: '/project9.png',
       link: 'https://bella-murex.vercel.app/'
+    },
+    {
+      id: 10,
+      title: 'Holding Hope',
+      description: 'A peaceful, step-by-step guide offering mothers practical teaching tools, daily care wisdom, and loving support for raising a child with Down Syndrome.',
+      image: '/project10.png',
+      link: 'https://holding-hope.vercel.app/'
     }
   ];
 
